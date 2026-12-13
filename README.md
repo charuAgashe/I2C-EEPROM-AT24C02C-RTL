@@ -1,5 +1,3 @@
-# I2C-EEPROM-AT24C02C-RTL
-RTL design and functional verification of AT24C02C I2C EEPROM using Verilog HDL and ModelSim.
 # I2C-Based EEPROM RTL Design | AT24C02C
 
 **RTL Design | Verilog HDL | I2C Protocol | Functional Verification | ModelSim**
@@ -82,26 +80,6 @@ Waveform screenshots and simulation outputs are available in the `Simulation_Res
 
 <!-- Add your waveform screenshot here after uploading it -->
 <!-- ![Simulation Waveform](Simulation_Results/waveform.png) -->
-
-## Repository Structure
-
-```text
-I2C-EEPROM-AT24C02C-RTL/
-│
-├── RTL/
-│   ├── I2C_master.v
-│   └── AT24C02C.v
-│
-├── Testbench/
-│   └── tb_I2C_EEPROM.v
-│
-├── Simulation_Results/
-│   ├── waveform.png
-│   └── simulation_result.png
-│
-├── Project_Report.pdf
-└── README.md
-```
 
 ## Tools and Technologies
 
