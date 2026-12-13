@@ -110,8 +110,8 @@ Waveform screenshots and simulation outputs are available in the `Simulation_Res
 
 Electronics and Telecommunication Engineering
 
-GitHub: [Add your GitHub profile link]
+GitHub:
 
 ---
 
-*This project was developed as part of
+*This project was developed as part of my learning journey in RTL Design and VLSI Engineering.
